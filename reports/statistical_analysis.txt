@@ -1,0 +1,45 @@
+THIRANEX - NETFLIX STATISTICAL ANALYSIS
+=======================================
+
+Total Titles: 8807
+Movies: 6131
+TV Shows: 2676
+
+Top 10 Release Years:
+release_year
+2018    1147
+2017    1032
+2019    1030
+2020     953
+2016     902
+2021     592
+2015     560
+2014     352
+2013     288
+2012     237
+
+Top 10 Countries:
+country
+United States     3689
+India             1046
+United Kingdom     804
+Canada             445
+France             393
+Japan              318
+Spain              232
+South Korea        231
+Germany            226
+Mexico             169
+
+Top 10 Genres:
+listed_in
+International Movies        2752
+Dramas                      2427
+Comedies                    1674
+International TV Shows      1351
+Documentaries                869
+Action & Adventure           859
+TV Dramas                    763
+Independent Movies           756
+Children & Family Movies     641
+Romantic Movies              616
